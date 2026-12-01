@@ -23,6 +23,8 @@ updates:
       - dependency-name: "tools.jackson.core:jackson-databind"
       - dependency-name: "com.atlassian.oai:swagger-request-validator-spring-webmvc"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "io.quarkus*"
+        update-types: ["version-update:semver-major"]
     groups:
       maven:
         patterns:
